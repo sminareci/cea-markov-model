@@ -1,5 +1,15 @@
 # Cost-Effectiveness of Colorectal Cancer Screening — Markov Cohort Model
 
+## Executive summary 
+
+**Bottom line:** Under base-case assumptions, a colorectal cancer screening program saves money and adds healthy life years compared with no screening — but the conclusion flips under plausible changes in cancer incidence and costs.
+
+- **Question:** From a US payer's perspective, is colorectal cancer screening worth paying for compared with no screening?
+- **What we did:** We built a simple 3-state model (Healthy → Cancer → Dead) that follows a group of patients over 20 years, one year at a time, tracking costs and quality-adjusted life years (QALYs — a standard health-economics way to count "years of life, weighted by quality"). We tested how sensitive the answer is to each assumption one at a time, and also ran 1,000 simulations drawing all assumptions from plausible ranges.
+- **What we found:** In the base case, screening costs about $282 less per patient and adds about 0.25 QALYs. That's a "dominant" result — better health at lower cost. The answer is most sensitive to how often unscreened people get cancer, how much screening costs, and how much cancer treatment costs. Across 1,000 simulations, screening was cost-effective about 77% of the time at a $50,000-per-QALY willingness-to-pay threshold, and about 85% of the time at $150,000.
+- **What it means:** Screening is attractive when local cancer incidence and treatment costs are in the middle of the plausible range — and the decision should hinge on those local parameters, not on the base case alone. Where incidence is low or screening is expensive, the economics can flip.
+- **Confidence and caveats:** This is a simplified teaching model with illustrative parameters and a 3-state structure. It is not a formal HTA submission, and the numbers should not be used to make real coverage decisions.
+
 ## Business question
 Is a colorectal cancer screening program cost-effective compared with no screening, from a US payer (Medicare) perspective?
 
